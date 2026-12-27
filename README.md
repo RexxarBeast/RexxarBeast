@@ -1,3 +1,3 @@
 <p align="center">
-  <img src="my.gif" alt="tim.gif" width="100%">
+  <img src="tim.gif" alt="tim gif" width="400">
 </p>
